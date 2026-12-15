@@ -10,6 +10,9 @@
 amends "package://github.com/kyleking/doneram/releases/download/v3.2.3/doneram@3.2.3#/Config.pkl"
 import "package://github.com/kyleking/doneram/releases/download/v3.2.3/doneram@3.2.3#/Config.pkl"
 
+/// Run before a PR opens: a bump that breaks it is bisected out into its own PR.
+validate = "mise run pre-push"
+
 local freshnessYml = ".github/workflows/freshness.yml"
 
 /// A `uses: owner/repo@<sha> # <tag>` GitHub Action pin, one capture group

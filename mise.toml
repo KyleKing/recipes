@@ -31,7 +31,7 @@ run = "./scripts/setup-spacy.sh"
 [tasks.format]
 depends = ["setup-spacy"]
 description = "Format (and generate) code"
-run = ["templ generate", "templ fmt ./goBuild/", "go fmt ./..."]
+run = ["go tool templ generate", "go tool templ fmt ./goBuild/", "go fmt ./..."]
 sources = ['**/*.go', '**/*.templ', 'go.sum']
 
 [tasks.format-djot]
@@ -108,7 +108,6 @@ run = ["go get -u .", "go mod tidy"]
 go = "1.25"
 "go:github.com/Antonboom/testifylint" = "1.6.4"
 "go:github.com/KyleKing/djot-fmt" = "latest"
-"go:github.com/a-h/templ/cmd/templ" = "0.3.1020" # Keep insync with https://github.com/a-h/templ/releases and go.mod
 "go:github.com/tdewolff/minify/v2/cmd/minify" = "latest"
 "npm:@biomejs/biome" = "latest"
 "npm:pagefind" = "latest"
