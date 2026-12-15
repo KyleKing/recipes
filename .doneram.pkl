@@ -7,8 +7,8 @@
 // arrive here through a copier update, so patching them locally would only
 // make the next update a merge.
 
-amends "package://github.com/kyleking/doneram/releases/download/v3.2.3/doneram@3.2.3#/Config.pkl"
-import "package://github.com/kyleking/doneram/releases/download/v3.2.3/doneram@3.2.3#/Config.pkl"
+amends "package://github.com/kyleking/doneram/releases/download/v3.2.4/doneram@3.2.4#/Config.pkl"
+import "package://github.com/kyleking/doneram/releases/download/v3.2.4/doneram@3.2.4#/Config.pkl"
 
 /// Run before a PR opens: a bump that breaks it is bisected out into its own PR.
 validate = "mise run pre-push"
