@@ -105,14 +105,14 @@ description = "Update go dependencies"
 run = ["go get -u .", "go mod tidy"]
 
 [tools]
-go = "1.25"
+go = "1.27.5"
 "go:github.com/Antonboom/testifylint" = "1.6.4"
-"go:github.com/KyleKing/djot-fmt" = "latest"
-"go:github.com/tdewolff/minify/v2/cmd/minify" = "latest"
-"npm:@biomejs/biome" = "latest"
-"npm:pagefind" = "latest"
-"pipx:commitizen" = "latest"
-"pipx:optimize-images" = "latest"
+"go:github.com/KyleKing/djot-fmt" = "0.2.6"
+"go:github.com/tdewolff/minify/v2/cmd/minify" = "2.25.1"
+"npm:@biomejs/biome" = "2.6.12"
+"npm:pagefind" = "1.6.0"
+"pipx:commitizen" = "4.21.3"
+"pipx:optimize-images" = "2.3.0"
 # PLANNED: remove click when: https://github.com/explosion/spaCy/pull/13973
 python = { version = "3.13.12", postinstall = "python -m pip install spacy==3.8.14 click && python -m spacy download en_core_web_sm" }
-taplo = "latest"
+taplo = "0.10.0"
